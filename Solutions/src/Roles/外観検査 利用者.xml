@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Role id="{b3d7dcbd-1472-5d6a-9848-16856db868e0}" name="外観検査 利用者" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <IsCustomizable>1</IsCustomizable>
+  <IsAutoAssigned>0</IsAutoAssigned>
+  <RolePrivileges>
+    <RolePrivilege name="prvAppendToya_inspection" level="Global" />
+    <RolePrivilege name="prvAppendya_inspection" level="Global" />
+    <RolePrivilege name="prvCreateya_inspection" level="Global" />
+    <RolePrivilege name="prvReadya_inspection" level="Global" />
+    <RolePrivilege name="prvWriteya_inspection" level="Global" />
+  </RolePrivileges>
+</Role>

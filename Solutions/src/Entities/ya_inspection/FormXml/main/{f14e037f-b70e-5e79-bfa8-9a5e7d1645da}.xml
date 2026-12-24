@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{f14e037f-b70e-5e79-bfa8-9a5e7d1645da}</formid>
+    <IntroducedVersion>1.1.0.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs><tab verticallayout="true" id="{899a2a8a-ec7c-52ac-8e77-8b5805514273}" IsUserDefined="1"><labels><label description="全般" languagecode="1041" /></labels>
+        <columns><column width="100%"><sections><section showlabel="true" showbar="false" IsUserDefined="0" id="{5fc9511d-5259-5782-9d84-b47166c683f8}" name="General"><labels><label description="全般" languagecode="1041" /></labels>
+        <rows>
+<row><cell id="{2b3cb71d-ba70-569a-8bbd-c88281541a6a}"><labels><label description="検査番号" languagecode="1041" /></labels><control id="ya_name" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_name" disabled="true" /></cell></row>
+<row><cell id="{c8918001-aac0-59ad-8a83-a97bfd3a0d55}"><labels><label description="画像" languagecode="1041" /></labels><control id="ya_image" classid="{7E548B0D-209C-477B-9DCD-F0F44472381D}" datafieldname="ya_image" /></cell></row>
+<row><cell id="{5a34f8fd-fafa-57d2-93d6-407b9b99f2c3}"><labels><label description="AI の判定" languagecode="1041" /></labels><control id="ya_airesult" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_airesult" disabled="true" /></cell></row>
+<row><cell id="{46c3a7ce-2c1f-54ed-bb39-3b5556d748ce}"><labels><label description="信頼度" languagecode="1041" /></labels><control id="ya_confidence" classid="{C3EFE0C3-0EC6-42BE-8349-CBD9079DFD8E}" datafieldname="ya_confidence" disabled="true" /></cell></row>
+<row><cell id="{85f7e7d1-8378-5082-b9ad-713580068159}"><labels><label description="信頼度の境目" languagecode="1041" /></labels><control id="ya_threshold" classid="{C3EFE0C3-0EC6-42BE-8349-CBD9079DFD8E}" datafieldname="ya_threshold" disabled="true" /></cell></row>
+<row><cell id="{f1238a3b-fb68-5c39-8586-6b89d3421c48}"><labels><label description="要確認" languagecode="1041" /></labels><control id="ya_needsreview" classid="{67FAC785-CD58-4F9F-ABB3-4B7DDC6ED5ED}" datafieldname="ya_needsreview" /></cell></row>
+<row><cell id="{9a93c624-ae1c-5157-9757-1ceb44a4612c}"><labels><label description="最終判定" languagecode="1041" /></labels><control id="ya_finaljudgment" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="ya_finaljudgment" /></cell></row>
+<row><cell id="{cfd3c530-e000-55aa-8010-3ea131580c05}"><labels><label description="メモ" languagecode="1041" /></labels><control id="ya_note" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_note" /></cell></row>
+<row><cell id="{c15a6157-0a5b-5760-9a20-162d5aeb8862}"><labels><label description="検査者" languagecode="1041" /></labels><control id="ya_inspector" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_inspector" disabled="true" /></cell></row>
+<row><cell id="{011f6d79-f7e0-5035-a9df-a81e666de65b}"><labels><label description="最終判定者" languagecode="1041" /></labels><control id="ya_reviewer" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_reviewer" disabled="true" /></cell></row>
+</rows></section></sections></column></columns></tab></tabs>
+      <DisplayConditions Order="0" FallbackForm="true"><Everyone /></DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames><LocalizedName description="情報" languagecode="1041" /></LocalizedNames>
+  </systemform>
+</forms>
